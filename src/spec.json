@@ -102,7 +102,12 @@
         "Data",
         "Referente",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "stripe": "green"
+      }
     },
     {
       "id": "proposte-da-valutare",
