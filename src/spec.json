@@ -1,0 +1,283 @@
+{
+  "title": "Cartellone degli eventi estivi",
+  "description": "Organizza le proposte e alterna i tipi di spettacolo durante la stagione estiva. Controlla le date e lo stato di ogni proposta per preparare un cartellone vario.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cartellone",
+      "title": "Cartellone estivo",
+      "description": "Proposte in programma, distribuite tra luoghi e tipi di spettacolo per offrire appuntamenti diversi durante la settimana.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Tipi di spettacolo",
+          "value": "4"
+        },
+        {
+          "label": "Proposte da valutare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Evento",
+        "Tipo",
+        "Luogo",
+        "Data",
+        "Referente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Racconti al tramonto",
+          "Teatro",
+          "Giardino delle Vele",
+          "10/07/2026",
+          "Lumo",
+          "Da valutare"
+        ],
+        [
+          "Suoni di Nubi",
+          "Musica",
+          "Piazza delle Conchiglie",
+          "11/07/2026",
+          "Vela",
+          "Confermato"
+        ],
+        [
+          "Passi di Luna",
+          "Danza",
+          "Cortile dei Gelsi",
+          "12/07/2026",
+          "Nubi",
+          "Confermato"
+        ],
+        [
+          "Circo delle Onde",
+          "Circo",
+          "Giardino delle Vele",
+          "13/07/2026",
+          "Timo",
+          "Da valutare"
+        ],
+        [
+          "Note in piazza",
+          "Musica",
+          "Piazza delle Conchiglie",
+          "14/07/2026",
+          "Lumo",
+          "Confermato"
+        ],
+        [
+          "La lanterna blu",
+          "Teatro",
+          "Cortile dei Gelsi",
+          "15/07/2026",
+          "Vela",
+          "Confermato"
+        ],
+        [
+          "Girotondo di stelle",
+          "Danza",
+          "Giardino delle Vele",
+          "16/07/2026",
+          "Nubi",
+          "In preparazione"
+        ],
+        [
+          "Piccolo grande circo",
+          "Circo",
+          "Piazza delle Conchiglie",
+          "17/07/2026",
+          "Timo",
+          "In preparazione"
+        ]
+      ],
+      "form": [
+        "Evento",
+        "Tipo",
+        "Luogo",
+        "Data",
+        "Referente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "proposte-da-valutare",
+      "title": "Proposte da valutare",
+      "description": "Controlla le proposte non ancora confermate e scegli date e luoghi che mantengano vario il programma.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "3"
+        },
+        {
+          "label": "Date vicine",
+          "value": "2"
+        },
+        {
+          "label": "Luoghi disponibili",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Evento",
+        "Tipo",
+        "Luogo",
+        "Data",
+        "Referente",
+        "Controllo"
+      ],
+      "rows": [
+        [
+          "Burattini sotto le stelle",
+          "Teatro",
+          "Cortile dei Gelsi",
+          "18/07/2026",
+          "Lumo",
+          "Verificare durata"
+        ],
+        [
+          "Aria di festa",
+          "Musica",
+          "Piazza delle Conchiglie",
+          "19/07/2026",
+          "Vela",
+          "Controllare impianto"
+        ],
+        [
+          "Acrobazie leggere",
+          "Circo",
+          "Giardino delle Vele",
+          "20/07/2026",
+          "Timo",
+          "Verificare spazio"
+        ],
+        [
+          "Il giardino danzante",
+          "Danza",
+          "Cortile dei Gelsi",
+          "21/07/2026",
+          "Nubi",
+          "Valutare alternanza"
+        ],
+        [
+          "Voci di mare",
+          "Musica",
+          "Giardino delle Vele",
+          "22/07/2026",
+          "Lumo",
+          "Controllare impianto"
+        ],
+        [
+          "La storia del vento",
+          "Teatro",
+          "Piazza delle Conchiglie",
+          "23/07/2026",
+          "Vela",
+          "Valutare alternanza"
+        ]
+      ],
+      "form": [
+        "Evento",
+        "Tipo",
+        "Luogo",
+        "Data",
+        "Referente",
+        "Controllo"
+      ]
+    },
+    {
+      "id": "calendario-luoghi",
+      "title": "Date e luoghi",
+      "description": "Consulta gli appuntamenti confermati e verifica che spettacoli simili non si concentrino nello stesso luogo o in giorni vicini.",
+      "metrics": [
+        {
+          "label": "Appuntamenti confermati",
+          "value": "6"
+        },
+        {
+          "label": "Luoghi in uso",
+          "value": "3"
+        },
+        {
+          "label": "Prossimo appuntamento",
+          "value": "24/07/2026"
+        }
+      ],
+      "columns": [
+        "Evento",
+        "Tipo",
+        "Luogo",
+        "Data",
+        "Orario",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "La piazza canta",
+          "Musica",
+          "Piazza delle Conchiglie",
+          "24/07/2026",
+          "20:30",
+          "Confermato"
+        ],
+        [
+          "Ombre in scena",
+          "Teatro",
+          "Cortile dei Gelsi",
+          "25/07/2026",
+          "21:00",
+          "Confermato"
+        ],
+        [
+          "Danza delle foglie",
+          "Danza",
+          "Giardino delle Vele",
+          "26/07/2026",
+          "20:30",
+          "Confermato"
+        ],
+        [
+          "Il circo dei colori",
+          "Circo",
+          "Piazza delle Conchiglie",
+          "27/07/2026",
+          "18:00",
+          "Confermato"
+        ],
+        [
+          "Canzoni al fresco",
+          "Musica",
+          "Cortile dei Gelsi",
+          "28/07/2026",
+          "20:30",
+          "Confermato"
+        ],
+        [
+          "Favole in movimento",
+          "Teatro",
+          "Giardino delle Vele",
+          "29/07/2026",
+          "18:00",
+          "Confermato"
+        ]
+      ],
+      "form": [
+        "Evento",
+        "Tipo",
+        "Luogo",
+        "Data",
+        "Orario",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda",
+  "theme": {
+    "palette": "prugna",
+    "fonts": "editoriale"
+  }
+}
